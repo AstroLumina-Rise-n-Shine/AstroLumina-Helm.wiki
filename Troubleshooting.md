@@ -107,7 +107,7 @@ Doppler config.
 ```bash
 kubectl get dopplersecrets -n doppler-operator-system
 kubectl describe dopplersecret astrolumina-staging-payment-api -n doppler-operator-system
-kubectl get secret env-payment-api-secrets -n $NS -o jsonpath='{.data.STRIPE_SK}' | base64 -d | cut -c1-8
+kubectl get secret env-payment-api-secrets -n $NS -o jsonpath='{.data.REVOLUT_PAY_SECRET_KEY}' | base64 -d | cut -c1-8
 ```
 
 | Observation | Cause |
